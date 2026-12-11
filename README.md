@@ -1,17 +1,16 @@
 # md2cv
 
-My CV pipeline: one master CV in Markdown, a tailored copy per job application, and a single command that renders each into a clean, ATS-friendly A4 PDF that's ready to attach.
+My CV pipeline: one master CV in Markdown, a tailored copy per job application and a command that renders each into a clean, ATS-friendly A4 PDF.
 
-[`base/master/cv.md`](base/master/cv.md) is my actual CV, and [`base/master/Christopher Ewen CV.pdf`](base/master/Christopher%20Ewen%20CV.pdf) is what md2cv turns it into.
+[`base/master/cv.md`](base/master/cv.md) is my master CV in markdown and [`base/master/Christopher Ewen CV.pdf`](base/master/Christopher%20Ewen%20CV.pdf) is the pdf output.
 
 ## Why
 
-Tailoring a CV in Word for every application is slow, and the formatting drifts between versions. Keeping CVs as Markdown means:
+Keeping CVs as Markdown means:
 
 - **Content and layout stay separate.** I edit text, and the stylesheet in `md2cv.py` handles typography the same way every time.
 - **Every application is a diff.** `diff base/master/cv.md applications/acme/cv.md` shows exactly how a CV was tailored.
 - **ATS-friendly output.** Single column, real text, no tables or text boxes, so applicant tracking systems parse it correctly.
-- **It works well with AI tools.** I drop the job description into the application folder as `jd.txt` and have an AI coding assistant tailor `cv.md` against it. Then I review the diff and render the PDF.
 
 ## How it works
 
