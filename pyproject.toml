@@ -1,0 +1,14 @@
+[project]
+name = "md2cv"
+version = "0.1.0"
+description = "Markdown CVs and cover letters rendered to clean, ATS-friendly PDFs"
+requires-python = ">=3.12"
+dependencies = [
+    "loguru>=0.7.3",
+    "markdown>=3.10.2",
+    "typer>=0.26.7",
+    "weasyprint>=69.0",
+]
+
+[tool.uv]
+package = false
